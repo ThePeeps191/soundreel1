@@ -146,7 +146,8 @@ def trace(im,xx,yy,valid,k,r=11):
         if h-l<2:continue
         xy=np.column_stack([xx[l:h],yy[l:h]])
         thick=3 if r>=10 else 2
-        if r>=9:line(im,xy,(249,249,249),thick+2)
+        # Keep even the fine upper trace legible against the darker cuts.
+        line(im,xy,(249,249,249),thick+2)
         line(im,xy,ink if r>=10 else (50,50,53),thick)
     if good[-1]:dot(im,xx[k],yy[k],r,r<10)
 def formula_intro(q,t,sec):
@@ -211,7 +212,8 @@ def frame(n):
         if 40<=n<54:putfilm(im,(n-40)//2,1)
     else:
         pulse=np.exp(-np.mod(v-D,.96)*15) if v>D else 0
-        opacity=(.27+.102*pulse)*np.clip((19.18-v)/.22,0,1)
+        # Limit beat accents to 45% so the picture stays behind the graph.
+        opacity=(.38+.07*pulse)*np.clip((19.18-v)/.22,0,1)
         putfilm(im,int(v*30+.0001),opacity)
         ay=881 if sec==3 else 944
         axes(im,540,ay)
