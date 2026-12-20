@@ -36,3 +36,13 @@ To recreate the Python environment, use `uv venv --python 3.12 .venv` and `uv pi
 I turned the Polyester edit into a math problem. Wait for the bass at 0:08. 🔊
 
 Inspired by @soundfunc · original edit by @foryouamv
+
+## Website
+
+[Watch and download the full-resolution reel](https://thepeeps191.github.io/soundreel1/).
+
+The repository is public, including the clean exports and source material. GitHub Pages serves only the dedicated `gh-pages` branch. The player uses native video controls, inline playback and a direct, same-origin download. No JavaScript or build tools are needed on the website.
+
+After pushing changes to `main`, run `./publish.sh` from an authenticated checkout. It builds the Pages branch from a fixed list of files on `origin/main` using a temporary Git index. The HTML, fonts, font licenses and `.nojekyll` come from `site/`. The poster and watermarked MP4 come from the project root. GitHub Pages deploys the branch automatically.
+
+The display and text fonts are Instrument Serif and Instrument Sans, distributed by Fontsource under the SIL Open Font License. The license files are in [site/fonts](site/fonts/).
