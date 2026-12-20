@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-type="product">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Polyester by @archallenge_ — Watch and download</title>
+  <meta name="description" content="Watch the graphs follow the music in Polyester by @archallenge_ and download the full-resolution 1080 × 1920 reel.">
+  <meta name="theme-color" content="#e2e2e2">
+  <meta name="page-type" content="product">
+  <meta name="site-kind" content="other">
+  <meta property="og:title" content="Polyester by @archallenge_">
+  <meta property="og:type" content="video.other">
+  <meta property="og:description" content="Math functions you can hear. Watch the reel or download the full 60 fps video.">
+  <meta property="og:image" content="https://thepeeps191.github.io/soundreel1/Cover-archallenge.png">
+  <meta property="og:url" content="https://thepeeps191.github.io/soundreel1/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://thepeeps191.github.io/soundreel1/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237d0c14'/%3E%3Cpath stroke='white' stroke-width='2.6' stroke-linecap='round' d='M6 14v4m5-9v14m5-18v22m5-16v10m5-7v4'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family:"Instrument Serif"; src:url("fonts/instrument-serif.woff2") format("woff2"); font-display:swap }
+    @font-face { font-family:"Instrument Sans"; src:url("fonts/instrument-sans.woff2") format("woff2"); font-display:swap }
+    :root {
+      --p-bg:#e2e2e2; --p-ink:#7d0c14; --p-muted:#7a4a4e;
+      --font-display:"Instrument Serif", Georgia, serif;
+      --font-text:"Instrument Sans",system-ui,sans-serif;
+    }
+    * { box-sizing:border-box }
+    body,h1,p { margin:0 }
+    body { background:var(--p-bg); color:var(--p-ink); font:400 1rem/1.4 var(--font-text) }
+    :focus-visible { outline:3px solid var(--p-ink); outline-offset:5px }
+    .skip { position:fixed; top:12px; left:12px; z-index:2; padding:12px; background:white; color:inherit; transform:translateY(-180%) }
+    .skip:focus { transform:none }
+    .hero {
+      min-height:100vh; min-height:100svh; display:grid; place-items:center;
+      padding:max(24px,env(safe-area-inset-top)) 6vw max(24px,env(safe-area-inset-bottom));
+    }
+    .wrap {
+      width:100%; max-width:1050px; display:grid; align-items:center; justify-content:center;
+      grid-template-columns:min(38vw,500px) min(40vw,48vh,465px);
+      grid-template-columns:min(38vw,500px) min(40vw,48svh,465px);
+      grid-template-areas:"title player" "action player"; column-gap:clamp(40px,9vw,140px);
+    }
+    header { grid-area:title; align-self:end; padding-bottom:clamp(36px,6vh,70px) }
+    h1 { font:400 clamp(78px,10.9vw,151px)/1 var(--font-display); letter-spacing:-.036em; margin-left:-.025em }
+    .artist { font-size:clamp(19px,1.75vw,25px); margin-top:14px }
+    .wave { display:block; width:clamp(150px,16vw,222px); height:auto; margin-bottom:24px }
+    video {
+      display:block; grid-area:player; width:100%; height:auto; aspect-ratio:9/16; object-fit:contain;
+      background:#fdfdfc; border-radius:14px; box-shadow:0 12px 44px #38171c14,0 1px 3px #38171c16;
+    }
+    .action { grid-area:action; align-self:start; width:min(100%,345px) }
+    .info { display:flex; align-items:center; justify-content:space-between; font-size:15px; color:var(--p-muted); margin-bottom:16px; font-variant-numeric:tabular-nums }
+    .info i { width:3px; height:3px; border-radius:50%; background:currentColor }
+    .download { display:flex; justify-content:center; align-items:center; gap:10px; text-decoration:none;
+      background:var(--p-ink); color:#fff; min-height:60px; padding:12px 16px; border-radius:10px;
+      font-size:17px; transition:background .2s, transform .2s }
+    .download span { font-size:14px; border-left:1px solid #ffffff61; padding-left:14px; margin-left:4px; color:#ffe7e6 }
+    .download svg { width:21px; height:21px; transition:transform .2s }
+    @media (hover:hover) {
+      .download:hover { transform:translateY(-2px); background:#620910 }
+      .download:hover svg { transform:translateY(2px) }
+    }
+    .download:active { transform:scale(.98) }
+    @media (max-width:740px) and (orientation:portrait), (max-width:560px) {
+      .hero { padding:max(16px,env(safe-area-inset-top)) 5vw max(16px,env(safe-area-inset-bottom)) }
+      .wrap {
+        max-width:440px; grid-template-columns:100%; grid-template-areas:"title" "player" "action";
+        row-gap:clamp(12px,1.9svh,22px); justify-items:center;
+      }
+      header { width:100%; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:0 }
+      h1 { font-size:clamp(41px,12vw,57px) }
+      .artist { font-size:clamp(15px,4vw,18px); margin:0 }
+      .wave { display:none }
+      video { width:min(100%,max(195px,calc((100svh - 234px) * .5625))); border-radius:10px }
+      .action { width:100% }
+      .info { font-size:14px; justify-content:center; gap:clamp(10px,4vw,22px); margin-bottom:11px }
+      .download { min-height:54px; font-size:16px; gap:8px; padding:12px 8px }
+      .download span { padding-left:10px; margin-left:2px; font-size:13px }
+    }
+    @media (orientation:landscape) and (max-height:560px) {
+      .hero { padding:12px 4vw }
+      .wrap { grid-template-columns:min(49vw,345px) min(40vw,51svh); column-gap:8vw }
+      header { padding-bottom:24px }
+      .wave { display:none }
+      h1 { font-size:min(12vw,20svh) }
+      .artist { margin-top:6px; font-size:18px }
+      .info { margin-bottom:10px; font-size:13px }
+      .download { min-height:48px; font-size:15px; padding:8px; gap:6px }
+      .download span { font-size:12px; padding-left:7px }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      [data-enter] { animation:enter .38s ease-out both }
+      @keyframes enter { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
+    }
+    @media (prefers-reduced-motion:reduce) { * { transition:none !important } }
+  </style>
+</head>
+<body>
+  <a href="#player" class="skip">Skip to video</a>
+  <main>
+    <section class="hero" aria-labelledby="title" data-enter>
+      <div class="wrap">
+        <header>
+          <svg class="wave" viewBox="0 0 240 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5">
+            <path d="M2 14v14M6 15v12M10 19v4M14 19v4M18 16v10M22 16v10M26 16v10M30 16v10M34 18v6M38 19v4M42 18v6M46 19v4M50 19v4M54 18v6M58 17v8M62 16v10M66 16v10M70 15v12M74 14v14M78 7v28M82 5v32M86 4v34M90 3v36M94 3v36M98 11v20M102 9v24M106 4v34M110 3v36M114 2v38M118 14v14M122 7v28M126 3v36M130 3v36M134 3v36M138 17v8M142 14v14M146 16v10M150 14v14M154 11v20M158 12v18M162 3v36M166 3v36M170 2v38M174 4v34M178 13v16M182 4v34M186 4v34M190 2v38M194 5v32M198 14v14M202 3v36M206 4v34M210 3v36M214 6v30M218 16v10M222 14v14M226 14v14M230 14v14M234 12v18M238 12v18"/>
+          </svg>
+          <h1 id="title">Polyester</h1>
+          <p class="artist">by @archallenge_</p>
+        </header>
+        <video id="player" controls playsinline preload="metadata" width="1080" height="1920"
+               poster="Cover-archallenge.png" src="Polyester-archallenge.mp4"
+               aria-label="Polyester by @archallenge_. Graphs and equations trace the instrumental soundtrack.">
+          Your browser cannot play this video. Use the download button to save the MP4.
+        </video>
+        <div class="action">
+          <p class="info"><span>1080 × 1920</span><i></i><span>60 fps</span><i></i><span>23.4 seconds</span></p>
+          <a class="download" href="Polyester-archallenge.mp4" download="Polyester-archallenge.mp4">
+            <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+            </svg>
+            Download video <span>MP4 · 13.7 MB</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
